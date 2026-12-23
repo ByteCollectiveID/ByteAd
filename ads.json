@@ -21,59 +21,10 @@
           "rbxassetid://106914964466099",
           "rbxassetid://117485960864077"
         ]
-      },
-      {
-        "name": "PIXLAds",
-        "totalFrames": 50,
-        "framesPerSheet": 25,
-        "rows": 5,
-        "columns": 5,
-        "fps": 20,
-        "full60fps": false,
-        "pingPong": true,
-        "textures": [
-          "rbxassetid://126701614313799",
-          "rbxassetid://104240953583002"
-        ]
       }
+      
     ],
-    "9:16": [
-      {
-        "name": "ByteX",
-        "totalFrames": 207,
-        "framesPerSheet": 25,
-        "rows": 5,
-        "columns": 5,
-        "fps": 13,
-        "full60fps": false,
-        "pingPong": false,
-        "textures": [
-          "rbxassetid://86843500061543",
-          "rbxassetid://95745520174657",
-          "rbxassetid://90081379563059",
-          "rbxassetid://99887763692931",
-          "rbxassetid://102443028748445",
-          "rbxassetid://106316563539883",
-          "rbxassetid://136599703860566",
-          "rbxassetid://106914964466099",
-          "rbxassetid://117485960864077"
-        ]
-      },
-      {
-        "name": "PIXLAds",
-        "totalFrames": 50,
-        "framesPerSheet": 25,
-        "rows": 5,
-        "columns": 5,
-        "fps": 20,
-        "full60fps": false,
-        "pingPong": true,
-        "textures": [
-          "rbxassetid://126701614313799",
-          "rbxassetid://104240953583002"
-        ]
-      }
-    ],
+
     "3D_16:9": [
       {
         "name": "ByteX3D",
@@ -113,19 +64,7 @@
           "rbxassetid://136341303768459"
         ]
       },
-      {
-        "name": "PIXLAds",
-        "totalFrames": 50,
-        "framesPerSheet": 25,
-        "rows": 5,
-        "columns": 5,
-        "fps": 20,
-        "full60fps": false,
-        "pingPong": true,
-        "textures": [
-          "rbxassetid://126701614313799",
-          "rbxassetid://104240953583002"
-        ]
+      
       }
     ]
   }
