@@ -1,0 +1,132 @@
+{
+  "categories": {
+    "16:9": [
+      {
+        "name": "ByteX",
+        "totalFrames": 207,
+        "framesPerSheet": 25,
+        "rows": 5,
+        "columns": 5,
+        "fps": 13,
+        "full60fps": false,
+        "pingPong": false,
+        "textures": [
+          "rbxassetid://86843500061543",
+          "rbxassetid://95745520174657",
+          "rbxassetid://90081379563059",
+          "rbxassetid://99887763692931",
+          "rbxassetid://102443028748445",
+          "rbxassetid://106316563539883",
+          "rbxassetid://136599703860566",
+          "rbxassetid://106914964466099",
+          "rbxassetid://117485960864077"
+        ]
+      },
+      {
+        "name": "PIXLAds",
+        "totalFrames": 50,
+        "framesPerSheet": 25,
+        "rows": 5,
+        "columns": 5,
+        "fps": 20,
+        "full60fps": false,
+        "pingPong": true,
+        "textures": [
+          "rbxassetid://126701614313799",
+          "rbxassetid://104240953583002"
+        ]
+      }
+    ],
+    "9:16": [
+      {
+        "name": "ByteX",
+        "totalFrames": 207,
+        "framesPerSheet": 25,
+        "rows": 5,
+        "columns": 5,
+        "fps": 13,
+        "full60fps": false,
+        "pingPong": false,
+        "textures": [
+          "rbxassetid://86843500061543",
+          "rbxassetid://95745520174657",
+          "rbxassetid://90081379563059",
+          "rbxassetid://99887763692931",
+          "rbxassetid://102443028748445",
+          "rbxassetid://106316563539883",
+          "rbxassetid://136599703860566",
+          "rbxassetid://106914964466099",
+          "rbxassetid://117485960864077"
+        ]
+      },
+      {
+        "name": "PIXLAds",
+        "totalFrames": 50,
+        "framesPerSheet": 25,
+        "rows": 5,
+        "columns": 5,
+        "fps": 20,
+        "full60fps": false,
+        "pingPong": true,
+        "textures": [
+          "rbxassetid://126701614313799",
+          "rbxassetid://104240953583002"
+        ]
+      }
+    ],
+    "3D_16:9": [
+      {
+        "name": "ByteX3D",
+        "totalFrames": 166,
+        "framesPerSheet": 25,
+        "rows": 5,
+        "columns": 5,
+        "fps": 10,
+        "full60fps": false,
+        "pingPong": false,
+        "textures": [
+          "rbxassetid://115743169981843",
+          "rbxassetid://111368501199582",
+          "rbxassetid://117140504558561",
+          "rbxassetid://115764079909559",
+          "rbxassetid://94782522037994",
+          "rbxassetid://134396202517130",
+          "rbxassetid://124436272493942"
+        ]
+      },
+      {
+        "name": "ByteX5K3D",
+        "totalFrames": 160,
+        "framesPerSheet": 25,
+        "rows": 5,
+        "columns": 5,
+        "fps": 10,
+        "full60fps": false,
+        "pingPong": false,
+        "textures": [
+          "rbxassetid://107297866096208",
+          "rbxassetid://115838297581085",
+          "rbxassetid://74978075452280",
+          "rbxassetid://83368460864532",
+          "rbxassetid://100037943671011",
+          "rbxassetid://131731239198854",
+          "rbxassetid://136341303768459"
+        ]
+      },
+      {
+        "name": "PIXLAds",
+        "totalFrames": 50,
+        "framesPerSheet": 25,
+        "rows": 5,
+        "columns": 5,
+        "fps": 20,
+        "full60fps": false,
+        "pingPong": true,
+        "textures": [
+          "rbxassetid://126701614313799",
+          "rbxassetid://104240953583002"
+        ]
+      }
+    ]
+  }
+}
