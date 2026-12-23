@@ -95,25 +95,6 @@
         ]
       },
       {
-        "name": "fallback",
-        "totalFrames": 160,
-        "framesPerSheet": 25,
-        "rows": 5,
-        "columns": 5,
-        "fps": 20,
-        "full60fps": false,
-        "pingPong": false,
-        "textures": [
-          "rbxassetid://90895180628343",
-		"rbxassetid://70747763208406",
-		"rbxassetid://125399419559305",
-		"rbxassetid://107295458041510",
-		"rbxassetid://119740170234957",
-		"rbxassetid://98676294841602",
-		"rbxassetid://128248718511235"
-        ]
-      },
-      {
         "name": "ByteX5K3D",
         "totalFrames": 160,
         "framesPerSheet": 25,
